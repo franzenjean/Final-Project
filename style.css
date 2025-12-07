@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #ee6983;
+    color: #fff;
+    padding: 15px 30px;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+nav .nav-links {
+    list-style: none;
+    display: flex;
+}
+nav .nav-links li {
+    margin-left: 20px;
+}
+nav .nav-links a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+nav .nav-links a:hover {
+    color: #00bcd4;
+}
+
+.hero {
+    
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url("https://picsum.photos/1600/900?business") no-repeat center center/cover;
+    color: #fff;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+    
+}
+.hero h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+.hero button {
+    padding: 10px 20px;
+    background: #a33757;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.hero button:hover {
+    background: #a33757;
+}
+
+
+.about {
+    padding: 50px 20px;
+    background: #fff;
+    text-align: center;
+}
+
+
+.contact {
+    padding: 50px 20px;
+    background: #f4f4f4;
+    text-align: center;
+}
+.contact form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+.contact input, .contact textarea {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+.contact button {
+    background: #850e35;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+.contact button:hover {
+    background: #850e35;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #ee6983;
+    color: #fff;
+}
+
